@@ -74,7 +74,7 @@ process_optional_libs() {
         if [[ -n "$apk_path" && -n "$libs" ]]; then
             local libs_array search_path libs_entry
             libs_array=$(echo "$libs" | sed 's/,/\", \"/g')
-            libs_entry="    optional_uses_libs: [\"$libs_array\"],"
+            libs_entry="	optional_uses_libs: [\"$libs_array\"],"
             search_path="apk: \"proprietary/$apk_path\""
 
             if grep -q "$search_path" "${ANDROIDBP}"; then
