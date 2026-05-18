@@ -1,6 +1,6 @@
 PRODUCT_PACKAGES += \
     ContactsProviderOverlay_GMS \
-    framework-resOverlay_GMS \
+    FrameworkResOverlay_GMS \
     GoogleConfigOverlay_GMS \
     GoogleWebViewOverlay_GMS \
     PixelConfigOverlay2018_GMS \
@@ -14,5 +14,5 @@ PRODUCT_PACKAGES += \
     SettingsProviderOverlay_GMS \
     SystemUIGXOverlay_GMS \
     SystemUIOverlay_GMS \
-    TelecomOverlay_GMS \
     TeleServiceOverlay_GMS \
+    TelecomOverlay_GMS

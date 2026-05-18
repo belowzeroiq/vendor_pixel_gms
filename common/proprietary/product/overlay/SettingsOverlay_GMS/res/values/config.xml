@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-FileCopyrightText: The LineageOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+<resources>
     <!-- List of packages that should be allowlisted for slice uri access. Do not translate -->
-    <string-array name="slice_allowlist_package_names" translatable="false">
+    <string-array name="slice_allowlist_package_names">
         <item>com.google.android.gms</item>
         <item>com.google.android.googlequicksearchbox</item>
     </string-array>
 
     <!-- List of packages that should be allowlisted for slice uri access for debugging purpose. Do not translate -->
-    <string-array name="slice_allowlist_package_names_for_dev" translatable="false">
+    <string-array name="slice_allowlist_package_names_for_dev">
         <item>com.google.android.apps.search.assistant.surfaces.voice.devapp</item>
     </string-array>
 
     <!-- List of a11y components on the device allowed to be enabled by Settings Slices -->
-    <string-array name="config_settings_slices_accessibility_components" translatable="false">
+    <string-array name="config_settings_slices_accessibility_components">
         <item>com.google.android.marvin.talkback/com.android.switchaccess.SwitchAccessService</item>
         <item>com.google.android.marvin.talkback/com.google.android.marvin.talkback.TalkBackService</item>
         <item>com.google.android.marvin.talkback/com.google.android.accessibility.selecttospeak.SelectToSpeakService</item>
@@ -24,12 +24,12 @@
     </string-array>
 
     <!-- Array of carrier IDs for which the Wi-Fi scorer toggle should be OFF by default. -->
-    <integer-array name="config_carrier_for_wifi_scorer_toggle_off" translatable="false">
+    <integer-array name="config_carrier_for_wifi_scorer_toggle_off">
         <item>1839</item>
     </integer-array>
 
     <!-- Array of carrier IDs for which the mobile network toggle should be disabled/hidden by default. -->
-    <integer-array name="config_carrier_for_mobile_network_toggle_disable" translatable="false">
+    <integer-array name="config_carrier_for_mobile_network_toggle_disable">
         <item>19</item>
         <item>25</item>
         <item>28</item>

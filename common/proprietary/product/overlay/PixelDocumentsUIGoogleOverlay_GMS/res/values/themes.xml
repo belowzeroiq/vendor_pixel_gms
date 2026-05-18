@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-FileCopyrightText: The LineageOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+<resources>
     <!-- DocumentsTheme is allow customize by run time overlay -->
     <style name="DocumentsTheme" parent="@android:style/Theme.DeviceDefault.DocumentsUI">
         <item name="android:windowBackground">?android:colorBackground</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowSoftInputMode">adjustUnspecified|stateUnspecified</item>
         <item name="android:actionModeBackground">?android:colorBackground</item>
-        <item name="android:actionBarSize">48.0dp</item>
-        <item name="android:strokeColor">#dadce0</item>
+        <item name="android:actionBarSize">48.0dip</item>
+        <item name="android:strokeColor">#ffdadce0</item>
         <item name="android:colorControlActivated">?android:colorForeground</item>
         <item name="android:statusBarColor">?android:colorBackground</item>
         <item name="android:navigationBarColor">?android:colorBackground</item>

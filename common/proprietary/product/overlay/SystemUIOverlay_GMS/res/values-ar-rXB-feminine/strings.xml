@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2026 The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <!-- Text of the first time usage tooltip of the "ambientcue" area. [CHAR LIMIT=NONE] -->
-    <string name="ambientcue_first_time_edu_text">(F)‏‮Magic‬‏ ‏‮Cue‬‏ ‏‮uses‬‏ ‏‮AI‬‏ ‏‮to‬‏ ‏‮proactively‬‏ ‏‮suggest‬‏ ‏‮info‬‏ ‏‮and‬‏ ‏‮actions‬‏ ‏‮relevant‬‏ ‏‮to‬‏ ‏‮what‬‏ ‏‮you’re‬‏ ‏‮doing‬‏ ‏‮on‬‏ ‏‮screen‬‏</string>
-</resources>

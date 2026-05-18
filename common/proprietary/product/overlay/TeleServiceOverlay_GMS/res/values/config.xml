@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-FileCopyrightText: The LineageOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+<resources>
     <!-- Class name for the default main Dialer activity [DO NOT TRANSLATE] -->
-    <string name="dialer_default_class" translatable="false">com.google.android.dialer.extensions.GoogleDialtactsActivity</string>
+    <string name="dialer_default_class">com.google.android.dialer.extensions.GoogleDialtactsActivity</string>
 
     <!-- The package name for the platform number verification supplier app. -->
-    <string name="platform_number_verification_package" translatable="false">com.google.android.gms</string>
+    <string name="platform_number_verification_package">com.google.android.gms</string>
 </resources>
