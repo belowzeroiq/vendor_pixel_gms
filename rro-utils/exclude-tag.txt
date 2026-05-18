@@ -51,7 +51,6 @@ color:icon_accent
 dimen:config_bottomDialogCornerRadius
 dimen:config_buttonCornerRadius
 dimen:config_dialogCornerRadius
-item:config_keyboardHapticFeedbackFixedAmplitude
 dimen:config_progressBarCornerRadius
 dimen:navigation_bar_gesture_larger_height
 dimen:system_app_widget_background_radius
@@ -90,6 +89,7 @@ integer:config_valid_wappush_index
 integer:config_volte_replacement_rat
 integer:def_screen_off_timeout
 item:config_highResTaskSnapshotScale
+item:config_keyboardHapticFeedbackFixedAmplitude
 string-array:config_countries_to_enable_shortcut_view
 string-array:config_defaultFirstUserRestrictions
 string-array:config_forceSlowJpegModeList
@@ -98,7 +98,9 @@ string-array:config_keep_warming_services
 string-array:config_mobile_hotspot_provision_app
 string-array:config_mobile_tcp_buffers
 string-array:config_nightDisplayColorTemperatureCoefficients
+string-array:config_notificationVibrationPatternToMetricIdMapping
 string-array:config_pluginAllowlist
+string-array:config_ringtoneVibrationPatternToMetricIdMapping
 string-array:config_udfps_enroll_stage_thresholds
 string-array:datausage_hiding_carrier_service_package_names
 string-array:enabled_networks_except_gsm_values
@@ -110,6 +112,7 @@ string-array:fingerprint_error_vendor
 string-array:pause_wallpaper_render_when_state_change
 string-array:thermal_mitigation_allowlisted_packages
 string-array:wfcSpnFormats
+string:ambientcue_first_time_edu_text
 string:android_start_title
 string:android_upgrading_title
 string:assistant_utterance
@@ -138,6 +141,7 @@ string:config_defaultProfcollectReportUploaderApp
 string:config_defaultRetailDemo
 string:config_feedbackIntentExtraKey
 string:config_feedbackIntentNameKey
+string:config_fingerprintFrrTargetComponent
 string:config_helpIntentExtraKey
 string:config_helpIntentNameKey
 string:config_helpPackageNameKey
@@ -193,6 +197,8 @@ string:wifi_calling_settings_activation_instructions
 string:wifi_calling_settings_title
 string:wifi_calling_suggestion_summary
 string:wifi_calling_turn_on
+integer:config_maxDesktopWindowingActiveTasks
+string:config_wallpaperCropperPackage
 
 # NON AOSP
 color:system_error
