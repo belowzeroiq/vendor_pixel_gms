@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- The name of the package that will hold the wallet role by default. -->
+    <string name="config_defaultWallet">‏‮com.google.android.gms‬‏</string>
+
+    <!-- The name of the package that will hold the device management role -->
+    <string name="config_devicePolicyManagement">‏‮com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58‬‏</string>
+
+    <!-- The name of the package that will handle updating the device management role. -->
+    <string name="config_devicePolicyManagementUpdater">‏‮com.google.android.gms‬‏</string>
+
+    <!-- The component name, flattened to a string, for the default select to speak service to be
+         enabled by the accessibility keyboard shortcut. If the service with the specified component
+         name is not preinstalled then this shortcut will do nothing. -->
+    <string name="config_defaultSelectToSpeakService">‏‮com.google.android.marvin.talkback/com.google.android.accessibility.selecttospeak.SelectToSpeakService‬‏</string>
+
+    <!-- The component name, flattened to a string, for the default voice access service to be
+     enabled by the accessibility keyboard shortcut. If the service with the specified component
+     name is not preinstalled then this shortcut will do nothing. -->
+    <string name="config_defaultVoiceAccessService">‏‮com.google.android.apps.accessibility.voiceaccess/com.google.android.apps.accessibility.voiceaccess.JustSpeakService‬‏</string>
+
+    <!-- Default component for QR code scanner -->
+    <string name="config_defaultQrCodeComponent">‏‮com.google.android.gms/.mlkit.barcode.ui.PlatformBarcodeScanningActivityProxy‬‏</string>
+
+    <!-- Package name of Health Connect data migrator application.  -->
+    <string name="config_healthConnectMigratorPackageName">‏‮com.google.android.apps.healthdata‬‏</string>
+
+    <!-- Action for opening identity check settings page [CHAR LIMIT=NONE] [DO NOT TRANSLATE] -->
+    <string name="identity_check_settings_action">‏‮com.google.android.gms.personalsafety.settings.IDENTITY_CHECK_SWITCH‬‏</string>
+
+    <!-- Package for opening identity check settings page [CHAR LIMIT=NONE] [DO NOT TRANSLATE] -->
+    <string name="identity_check_settings_package_name">‏‮com.google.android.gms‬‏</string>
+
+    <!-- The name of the system package that will hold the dependency installer role. -->
+    <string name="config_systemDependencyInstaller">‏‮com.google.android.gms‬‏</string>
+</resources>
